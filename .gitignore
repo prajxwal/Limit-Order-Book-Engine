@@ -34,3 +34,6 @@ Thumbs.db
 
 ## BenchmarkDotNet
 BenchmarkDotNet.Artifacts/
+
+## Simulation data (large binary files)
+data/
