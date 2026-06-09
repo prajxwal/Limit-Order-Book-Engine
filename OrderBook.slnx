@@ -2,6 +2,9 @@
   <Folder Name="/benchmarks/">
     <Project Path="benchmarks/MatchingEngine.Benchmarks/MatchingEngine.Benchmarks.csproj" />
   </Folder>
+  <Folder Name="/simulations/">
+    <Project Path="simulations/MatchingEngine.Simulation/MatchingEngine.Simulation.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/MatchingEngine/MatchingEngine.csproj" />
   </Folder>
