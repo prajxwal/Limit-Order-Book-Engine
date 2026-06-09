@@ -1,0 +1,36 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.vs/
+.vs/
+
+## Build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## IDE
+.idea/
+*.sln.iml
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## BenchmarkDotNet
+BenchmarkDotNet.Artifacts/

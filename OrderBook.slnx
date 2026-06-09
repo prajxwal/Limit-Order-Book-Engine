@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/MatchingEngine.Benchmarks/MatchingEngine.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/MatchingEngine/MatchingEngine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MatchingEngine.Tests/MatchingEngine.Tests.csproj" />
+  </Folder>
+</Solution>
