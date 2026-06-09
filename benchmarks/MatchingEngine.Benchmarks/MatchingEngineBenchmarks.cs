@@ -13,7 +13,7 @@ namespace MatchingEngine.Benchmarks;
 /// Run with: dotnet run -c Release --project benchmarks/MatchingEngine.Benchmarks/
 /// </summary>
 [MemoryDiagnoser]
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 public class MatchingEngineBenchmarks
 {
     private Core.MatchingEngine _engine = null!;
